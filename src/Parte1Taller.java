@@ -29,7 +29,7 @@ public class Parte1Taller {
         }
         System.out.printf("Aplica Descuento: %b %n",aplicaDescuento);
         System.out.printf("Valor del descuento: %.2f %n",totalDescuento);
-        System.out.printf("Total a Pagar: $%.2f %n",total);
+        System.out.printf("Total a P agar: $%.2f %n",total);
 
 
         System.out.println("EJERCICIO 3 - SWITCH ");
